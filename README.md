@@ -38,43 +38,6 @@ Auf diesem Profil dokumentiere ich meinen Fortschritt als Entwickler und veröff
 
 ---
 
-# 🚀 Aktuelle Schwerpunkte
-
-Zurzeit beschäftige ich mich intensiv mit folgenden Themen:
-
-- 🌐 Moderne Frontend-Entwicklung
-- ⚙️ Backend-Entwicklung und REST-APIs
-- 🤖 Künstliche Intelligenz & Automatisierung
-- 🏗️ Clean Code und Softwarearchitektur
-- 🧪 Unit Testing und Qualitätssicherung
-- 🔍 Debugging und Fehleranalyse
-- 🔄 Git, GitHub und moderne Entwicklungsprozesse
-- 📚 Kontinuierliche Weiterbildung durch praxisnahe Projekte
----
-
-## 💡 Lernen durch Machen
-
-Jedes Projekt in diesem Portfolio hat einen bestimmten Zweck.
-
-Manche Projekte dienen dazu, Grundlagen zu festigen. Andere beschäftigen sich mit APIs, Datenverarbeitung, Testing oder moderner Webentwicklung.
-
-Dabei geht es nicht darum, jedes Projekt von Anfang an perfekt zu machen.
-
-Viel wichtiger ist für mich:
-
-- 🧠 aus Fehlern zu lernen
-- 🔍 Probleme selbstständig zu analysieren und zu lösen
-- 🚀 neue Technologien auszuprobieren
-- 🛠️ bestehenden Code kontinuierlich zu verbessern
-- 🧪 Code zu testen und Fehler frühzeitig zu erkennen
-- 📚 mein Wissen durch praktische Projekte zu erweitern
-- 📈 meine Entwicklung als Softwareentwickler sichtbar zu dokumentieren
-
-> [!IMPORTANT]
-> Jedes Projekt ist ein Teil meines Entwicklungsprozesses. Fehler und Herausforderungen gehören für mich zum Lernen dazu und helfen mir dabei, meine Fähigkeiten kontinuierlich weiterzuentwickeln.
-
----
-
 # 🚀 Live-Demos
 
 Hier findest du eine Auswahl meiner Projekte. Jedes Projekt enthält eine Live-Demo sowie den vollständigen Quellcode auf GitHub.
@@ -86,3 +49,6 @@ Hier findest du eine Auswahl meiner Projekte. Jedes Projekt enthält eine Live-D
 
 > [!WARNING]
 > Einige Projekte befinden sich aktiv in der Entwicklung. Funktionen, Dokumentationen und Projektstrukturen können sich daher jederzeit ändern.
+
+> [!IMPORTANT]
+> Jedes Projekt ist ein Teil meines Entwicklungsprozesses. Fehler und Herausforderungen gehören für mich zum Lernen dazu und helfen mir dabei, meine Fähigkeiten kontinuierlich weiterzuentwickeln.
